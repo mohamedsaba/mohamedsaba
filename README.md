@@ -1,4 +1,4 @@
-<img alt="you checked my readme expecting a 10-page list of badges and tech stacks. instead you got alfred nobel ordering a foul, ta'ameya, fries, and eggplant sandwich." src="https://github.com/mohamedsaba/mohamedsaba/blob/main/meme.gif?raw=true" width="100%">
+<img alt="you checked my readme expecting a 10-page list of badges and tech stacks. instead you got alfred nobel ordering a foul, ta'ameya, fries, and eggplant sandwich." src="https://github.com/mohamedsaba/mohamedsaba/blob/main/meme.jpeg?raw=true" width="100%">
 
 <p align="center">
   i build software end to end — interfaces, infra, and ai things that actually do real work.
